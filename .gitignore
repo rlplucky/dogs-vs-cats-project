@@ -1,0 +1,7 @@
+venv/
+kagglecatsanddogs_3367a/
+dataset.zip
+master.zip
+train/
+test/
+*.h5
